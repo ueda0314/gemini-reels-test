@@ -1,0 +1,405 @@
+{
+  "template": "welcome",
+  "title": "動画作りを始めよう！",
+  "set": "stage",
+  "bgm": "calm",
+  "scenes": [
+    {
+      "id": "hook",
+      "say": "ようこそ！このキットで、あなたの動画作りを始めましょう。",
+      "head": [
+        "ようこそ！",
+        "動画作りを始めよう"
+      ],
+      "hl": 1,
+      "focus": "main",
+      "cam": [
+        {
+          "view": "near",
+          "on": "main",
+          "zoom": 0.78
+        },
+        {
+          "view": "front",
+          "on": "main",
+          "zoom": 0.75
+        }
+      ],
+      "acts": [
+        {
+          "do": "reveal",
+          "item": "gift",
+          "id": "main",
+          "at": "center",
+          "size": 1.65,
+          "on": 0
+        },
+        {
+          "do": "shake",
+          "item": "main",
+          "on": 1.7
+        }
+      ]
+    },
+    {
+      "id": "overview",
+      "say": "テーマを伝えると、AIが資料を調べ、台本と三次元アニメを準備します。",
+      "head": [
+        "テーマを伝える",
+        "台本と3D動画"
+      ],
+      "hl": 1,
+      "focus": "main",
+      "cam": [
+        {
+          "view": "right",
+          "on": "main",
+          "zoom": 0.72
+        },
+        {
+          "view": "front",
+          "on": "main",
+          "zoom": 0.75
+        }
+      ],
+      "acts": [
+        {
+          "do": "show",
+          "item": "laptop",
+          "id": "main",
+          "at": "center",
+          "size": 1.7,
+          "on": 0
+        },
+        {
+          "do": "shake",
+          "item": "main",
+          "on": 1.7
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "say": "初めて見る人にも伝わるか、台本をレビューして、出典を確かめます。",
+      "head": [
+        "初心者レビュー",
+        "出典を確認"
+      ],
+      "hl": 1,
+      "focus": "main",
+      "cam": [
+        {
+          "view": "near",
+          "on": "main",
+          "zoom": 0.78
+        },
+        {
+          "view": "front",
+          "on": "main",
+          "zoom": 0.75
+        }
+      ],
+      "acts": [
+        {
+          "do": "show",
+          "item": "book",
+          "id": "main",
+          "at": "center",
+          "size": 1.7,
+          "on": 0
+        },
+        {
+          "do": "shake",
+          "item": "main",
+          "on": 1.7
+        }
+      ]
+    },
+    {
+      "id": "approve",
+      "say": "台本を見て、納得したら承認。そこから動画を作ります。",
+      "head": [
+        "台本を確認",
+        "承認して制作"
+      ],
+      "hl": 1,
+      "focus": "main",
+      "cam": [
+        {
+          "view": "left",
+          "on": "main",
+          "zoom": 0.72
+        },
+        {
+          "view": "front",
+          "on": "main",
+          "zoom": 0.75
+        }
+      ],
+      "acts": [
+        {
+          "do": "show",
+          "item": "card",
+          "id": "main",
+          "at": "center",
+          "size": 1.7,
+          "on": 0,
+          "text": "OK",
+          "bg": "#d4f4d5"
+        },
+        {
+          "do": "shake",
+          "item": "main",
+          "on": 1.7
+        }
+      ]
+    },
+    {
+      "id": "notify",
+      "say": "完成したらGitHubからお知らせ。動画を見てから、投稿するか決めてください。",
+      "head": [
+        "完成のお知らせ",
+        "動画を確認"
+      ],
+      "hl": 1,
+      "focus": "main",
+      "cam": [
+        {
+          "view": "near",
+          "on": "main",
+          "zoom": 0.78
+        },
+        {
+          "view": "front",
+          "on": "main",
+          "zoom": 0.75
+        }
+      ],
+      "acts": [
+        {
+          "do": "show",
+          "item": "phone",
+          "id": "main",
+          "at": "center",
+          "size": 1.65,
+          "on": 0
+        },
+        {
+          "do": "shake",
+          "item": "main",
+          "on": 1.7
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "say": "まずは案内に沿って、GitHubや必要な設定を進めましょう。途中で休んでも大丈夫。",
+      "head": [
+        "設定を進める",
+        "途中で休めます"
+      ],
+      "hl": 1,
+      "focus": "main",
+      "cam": [
+        {
+          "view": "right",
+          "on": "main",
+          "zoom": 0.72
+        },
+        {
+          "view": "front",
+          "on": "main",
+          "zoom": 0.75
+        }
+      ],
+      "acts": [
+        {
+          "do": "show",
+          "item": "laptop",
+          "id": "main",
+          "at": "center",
+          "size": 1.65,
+          "on": 0
+        },
+        {
+          "do": "shake",
+          "item": "main",
+          "on": 1.7
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "say": "困ったらAIに、今の画面やエラーを伝えてください。公式のリンクから案内します。",
+      "head": [
+        "困ったときは",
+        "画面やエラーを伝える"
+      ],
+      "hl": 1,
+      "focus": "main",
+      "cam": [
+        {
+          "view": "near",
+          "on": "main",
+          "zoom": 0.78
+        },
+        {
+          "view": "front",
+          "on": "main",
+          "zoom": 0.75
+        }
+      ],
+      "acts": [
+        {
+          "do": "show",
+          "item": "magnifier",
+          "id": "main",
+          "at": "center",
+          "size": 1.7,
+          "on": 0
+        },
+        {
+          "do": "shake",
+          "item": "main",
+          "on": 1.7
+        }
+      ]
+    },
+    {
+      "id": "resume",
+      "say": "続きから、と送れば、終わった手順を確認して再開できます。",
+      "head": [
+        "「続きから」",
+        "設定を再開"
+      ],
+      "hl": 1,
+      "focus": "main",
+      "cam": [
+        {
+          "view": "left",
+          "on": "main",
+          "zoom": 0.72
+        },
+        {
+          "view": "front",
+          "on": "main",
+          "zoom": 0.75
+        }
+      ],
+      "acts": [
+        {
+          "do": "show",
+          "item": "book",
+          "id": "main",
+          "at": "center",
+          "size": 1.7,
+          "on": 0
+        },
+        {
+          "do": "shake",
+          "item": "main",
+          "on": 1.7
+        }
+      ]
+    },
+    {
+      "id": "safe",
+      "say": "パスワードやトークンはチャットには貼らず、本人の設定画面で扱ってください。",
+      "head": [
+        "秘密の情報は",
+        "チャットに貼らない"
+      ],
+      "hl": 1,
+      "focus": "main",
+      "cam": [
+        {
+          "view": "near",
+          "on": "main",
+          "zoom": 0.78
+        },
+        {
+          "view": "front",
+          "on": "main",
+          "zoom": 0.75
+        }
+      ],
+      "acts": [
+        {
+          "do": "show",
+          "item": "key",
+          "id": "main",
+          "at": "center",
+          "size": 1.7,
+          "on": 0
+        },
+        {
+          "do": "shake",
+          "item": "main",
+          "on": 1.7
+        }
+      ]
+    },
+    {
+      "id": "thanks",
+      "say": "このキットを選んでくれて、ありがとうございます。動画作りを楽しんでください！",
+      "head": [
+        "ありがとう！",
+        "動画作りを楽しもう"
+      ],
+      "hl": 1,
+      "focus": "main",
+      "cam": [
+        {
+          "view": "front",
+          "on": "main",
+          "zoom": 0.72
+        },
+        {
+          "view": "near",
+          "on": "main",
+          "zoom": 0.75
+        }
+      ],
+      "acts": [
+        {
+          "do": "reveal",
+          "item": "heart",
+          "id": "main",
+          "at": "center",
+          "size": 1.7,
+          "on": 0
+        },
+        {
+          "do": "confetti",
+          "on": 1.7
+        }
+      ]
+    }
+  ],
+  "citation": {
+    "say": "詳しい手順は、キットのスタートと案内書を見てください。",
+    "text": "このキットの START.md と docs/setup-guide.md",
+    "note": "わからないことはAIに聞いてね。",
+    "urls": []
+  },
+  "outro": {
+    "say": "あなたの最初の動画を、一緒に作りましょう。",
+    "head": [
+      "準備ができたら",
+      "スタート！"
+    ],
+    "button": ""
+  },
+  "caption": "このキットを選んでくれてありがとうございます。まずは見本で使い方と通知を確認します。",
+  "hashtags": [
+    "動画制作"
+  ],
+  "thumb": {
+    "q": [
+      "ようこそ！",
+      "動画作りキット"
+    ],
+    "tag": "使い方",
+    "t": 2
+  }
+}

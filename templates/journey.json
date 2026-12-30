@@ -1,0 +1,259 @@
+{
+  "_型": "身近な物から、試す→欠陥→改善→理由→現在の完成まで。必要に応じて試行を増やす。",
+  "template": "journey",
+  "title": "",
+  "set": "stage",
+  "scenes": [
+    {
+      "id": "hook",
+      "say": "身近な物から、こんな発明ができるとしたら？",
+      "head": [
+        "身近なものから",
+        "できるの？"
+      ],
+      "hl": 1,
+      "focus": "seed",
+      "acts": [
+        {
+          "do": "show",
+          "item": "cup",
+          "id": "seed",
+          "at": "center",
+          "size": 1.7,
+          "on": 0
+        },
+        {
+          "do": "shake",
+          "item": "seed",
+          "on": 1
+        }
+      ],
+      "cam": [
+        {
+          "view": "near",
+          "on": "seed",
+          "zoom": 0.8
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "say": "最初の材料は、私たちがよく見るものです。",
+      "head": [
+        "身近な材料"
+      ],
+      "focus": "material",
+      "acts": [
+        {
+          "do": "show",
+          "item": "cup",
+          "id": "material",
+          "size": 1.7,
+          "on": 0
+        },
+        {
+          "do": "shake",
+          "item": "material",
+          "on": 1
+        }
+      ],
+      "cam": [
+        {
+          "view": "front",
+          "on": "material",
+          "zoom": 0.8
+        }
+      ]
+    },
+    {
+      "id": "try1",
+      "say": "これを使って試してみると、ある変化が起きました。",
+      "head": [
+        "最初の試み"
+      ],
+      "focus": "device",
+      "acts": [
+        {
+          "do": "show",
+          "item": "flask",
+          "id": "device",
+          "size": 1.7,
+          "on": 0
+        },
+        {
+          "do": "shake",
+          "item": "device",
+          "on": 1
+        }
+      ],
+      "cam": [
+        {
+          "view": "right",
+          "on": "device",
+          "zoom": 0.8
+        }
+      ]
+    },
+    {
+      "id": "problem1",
+      "say": "でも、まだ問題が残っています。何が起きたのか見てみましょう。",
+      "head": [
+        "残った問題"
+      ],
+      "focus": "device",
+      "keep": true,
+      "acts": [
+        {
+          "do": "shake",
+          "item": "device",
+          "on": 0
+        },
+        {
+          "do": "shake",
+          "item": "device",
+          "on": 2
+        }
+      ],
+      "cam": [
+        {
+          "view": "left",
+          "on": "device",
+          "zoom": 0.8
+        }
+      ]
+    },
+    {
+      "id": "improve1",
+      "say": "そこで、問題を解決するために材料を変えてみました。",
+      "head": [
+        "どう改善する？"
+      ],
+      "focus": "new",
+      "acts": [
+        {
+          "do": "show",
+          "item": "jar",
+          "id": "new",
+          "size": 1.7,
+          "on": 0
+        },
+        {
+          "do": "shake",
+          "item": "new",
+          "on": 1
+        }
+      ],
+      "cam": [
+        {
+          "view": "near",
+          "on": "new",
+          "zoom": 0.8
+        }
+      ]
+    },
+    {
+      "id": "why1",
+      "say": "新しい材料はこう働くので、先ほどの問題が改善します。",
+      "head": [
+        "改善できた理由"
+      ],
+      "focus": "new",
+      "keep": true,
+      "acts": [
+        {
+          "do": "shake",
+          "item": "new",
+          "on": 0
+        },
+        {
+          "do": "shake",
+          "item": "new",
+          "on": 2
+        }
+      ],
+      "cam": [
+        {
+          "view": "front",
+          "on": "new",
+          "zoom": 0.8
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "say": "試行錯誤の積み重ねで、私たちの知っている形になりました。",
+      "head": [
+        "ついに完成"
+      ],
+      "focus": "finished",
+      "acts": [
+        {
+          "do": "reveal",
+          "item": "box",
+          "id": "finished",
+          "size": 1.6,
+          "on": 0
+        },
+        {
+          "do": "shake",
+          "item": "finished",
+          "on": 2
+        }
+      ],
+      "cam": [
+        {
+          "view": "right",
+          "on": "finished",
+          "zoom": 0.8
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "say": "身近なものにも、こんな工夫が隠れています。",
+      "head": [
+        "身近な発明"
+      ],
+      "focus": "finished",
+      "keep": true,
+      "acts": [
+        {
+          "do": "shake",
+          "item": "finished",
+          "on": 0
+        },
+        {
+          "do": "confetti",
+          "on": 2
+        }
+      ],
+      "cam": [
+        {
+          "view": "left",
+          "on": "finished",
+          "zoom": 0.8
+        }
+      ]
+    }
+  ],
+  "citation": {
+    "say": "出典は、確認した公式資料です。",
+    "text": "資料名",
+    "note": "歴史上の事実と説明上の再現を区別する",
+    "urls": [
+      "https://"
+    ]
+  },
+  "caption": "投稿文",
+  "hashtags": [
+    "豆知識"
+  ],
+  "thumb": {
+    "q": [
+      "どうやって",
+      "生まれた？"
+    ],
+    "t": 2,
+    "tag": "発明の歴史"
+  }
+}
